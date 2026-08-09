@@ -1,0 +1,30 @@
+#head{
+    font-weight:800;
+    font-size: 100px;
+    color: rgba(0, 0, 0, 0.796);
+    margin-top: 0px;
+    margin-bottom: 0px;
+}
+img{
+    width: 530px;
+    height: 425px;
+    margin-left: 100px;
+    margin-top: 30px;
+    margin-right: 200px;
+    border: 2px rgba(0, 0, 0, 0.796) solid;
+    padding: 20px;
+}
+button{
+    width: 200px;
+    height: 60px;
+    font-size: 20px;
+    color: rgba(0, 0, 0, 0.796);
+    position: relative;
+    bottom: 210px;
+    left: 50px;
+    size: 20px;
+
+}
+body{
+    margin: 0px;
+}
